@@ -1,0 +1,6149 @@
+fileFormatVersion: 2
+guid: 36381daefc8b1674184b887acd42dcf5
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2308792430509113598
+    second: New_Evil_Celestia_Skill_1_0
+  - first:
+      213: -1820120827639990070
+    second: New_Evil_Celestia_Skill_1_1
+  - first:
+      213: -639376210158828942
+    second: New_Evil_Celestia_Skill_1_2
+  - first:
+      213: 841567454995326627
+    second: New_Evil_Celestia_Skill_1_3
+  - first:
+      213: -2379257111027538472
+    second: New_Evil_Celestia_Skill_1_4
+  - first:
+      213: 1706264082576162946
+    second: New_Evil_Celestia_Skill_1_5
+  - first:
+      213: -9051080999519805289
+    second: New_Evil_Celestia_Skill_1_6
+  - first:
+      213: 4771604071044833974
+    second: New_Evil_Celestia_Skill_1_7
+  - first:
+      213: -8444806199225734294
+    second: New_Evil_Celestia_Skill_1_8
+  - first:
+      213: 1511993537302603382
+    second: New_Evil_Celestia_Skill_1_9
+  - first:
+      213: 7191784031552819774
+    second: New_Evil_Celestia_Skill_1_10
+  - first:
+      213: -7646311929753038538
+    second: New_Evil_Celestia_Skill_1_11
+  - first:
+      213: 3805289961596968585
+    second: New_Evil_Celestia_Skill_1_12
+  - first:
+      213: -5180043935638316557
+    second: New_Evil_Celestia_Skill_1_13
+  - first:
+      213: 5142194017223500597
+    second: New_Evil_Celestia_Skill_1_14
+  - first:
+      213: 3831835184097297263
+    second: New_Evil_Celestia_Skill_1_15
+  - first:
+      213: 7252491964198699765
+    second: New_Evil_Celestia_Skill_1_16
+  - first:
+      213: 8367786969746502348
+    second: New_Evil_Celestia_Skill_1_17
+  - first:
+      213: -8058901815310438080
+    second: New_Evil_Celestia_Skill_1_18
+  - first:
+      213: 6702110882010686164
+    second: New_Evil_Celestia_Skill_1_19
+  - first:
+      213: 9057018455803151920
+    second: New_Evil_Celestia_Skill_1_20
+  - first:
+      213: -3483036841560847059
+    second: New_Evil_Celestia_Skill_1_21
+  - first:
+      213: -2434713150870510539
+    second: New_Evil_Celestia_Skill_1_22
+  - first:
+      213: 2563921732640805293
+    second: New_Evil_Celestia_Skill_1_23
+  - first:
+      213: 8790997172856573210
+    second: New_Evil_Celestia_Skill_1_24
+  - first:
+      213: -6199275287408324437
+    second: New_Evil_Celestia_Skill_1_25
+  - first:
+      213: 6742150171352876014
+    second: New_Evil_Celestia_Skill_1_26
+  - first:
+      213: 3052096736327548176
+    second: New_Evil_Celestia_Skill_1_27
+  - first:
+      213: 525179035062333378
+    second: New_Evil_Celestia_Skill_1_28
+  - first:
+      213: 8372531820460472455
+    second: New_Evil_Celestia_Skill_1_29
+  - first:
+      213: 1927952942659293388
+    second: New_Evil_Celestia_Skill_1_30
+  - first:
+      213: 1789008864086270184
+    second: New_Evil_Celestia_Skill_1_31
+  - first:
+      213: -728575345973458136
+    second: New_Evil_Celestia_Skill_1_32
+  - first:
+      213: -6055953270895950622
+    second: New_Evil_Celestia_Skill_1_33
+  - first:
+      213: -7535674636573549067
+    second: New_Evil_Celestia_Skill_1_34
+  - first:
+      213: -314183590776323533
+    second: New_Evil_Celestia_Skill_1_35
+  - first:
+      213: -3552752306927908935
+    second: New_Evil_Celestia_Skill_1_36
+  - first:
+      213: 1968986277006066187
+    second: New_Evil_Celestia_Skill_1_37
+  - first:
+      213: -5681777094229305769
+    second: New_Evil_Celestia_Skill_1_38
+  - first:
+      213: -4764114239930988273
+    second: New_Evil_Celestia_Skill_1_39
+  - first:
+      213: 4327971456555371569
+    second: New_Evil_Celestia_Skill_1_40
+  - first:
+      213: 8449161868293087118
+    second: New_Evil_Celestia_Skill_1_41
+  - first:
+      213: 7813594261927843433
+    second: New_Evil_Celestia_Skill_1_42
+  - first:
+      213: -1800075634235424259
+    second: New_Evil_Celestia_Skill_1_43
+  - first:
+      213: -8859516489870290150
+    second: New_Evil_Celestia_Skill_1_44
+  - first:
+      213: -8968623023879038552
+    second: New_Evil_Celestia_Skill_1_45
+  - first:
+      213: 5628066030147616136
+    second: New_Evil_Celestia_Skill_1_46
+  - first:
+      213: 4478033499183032879
+    second: New_Evil_Celestia_Skill_1_47
+  - first:
+      213: -2001896301961289766
+    second: New_Evil_Celestia_Skill_1_48
+  - first:
+      213: 8656625786103899261
+    second: New_Evil_Celestia_Skill_1_49
+  - first:
+      213: 8784311278716453008
+    second: New_Evil_Celestia_Skill_1_50
+  - first:
+      213: -5720433558495668751
+    second: New_Evil_Celestia_Skill_1_51
+  - first:
+      213: 6234128904574084078
+    second: New_Evil_Celestia_Skill_1_52
+  - first:
+      213: 4530326099090399522
+    second: New_Evil_Celestia_Skill_1_53
+  - first:
+      213: 3508960557984382858
+    second: New_Evil_Celestia_Skill_1_54
+  - first:
+      213: -7560093806067147626
+    second: New_Evil_Celestia_Skill_1_55
+  - first:
+      213: 7516000344561157013
+    second: New_Evil_Celestia_Skill_1_56
+  - first:
+      213: 8662228619059606300
+    second: New_Evil_Celestia_Skill_1_57
+  - first:
+      213: -4736709122135939975
+    second: New_Evil_Celestia_Skill_1_58
+  - first:
+      213: -8394153441364382980
+    second: New_Evil_Celestia_Skill_1_59
+  - first:
+      213: 8421924638454744032
+    second: New_Evil_Celestia_Skill_1_60
+  - first:
+      213: 3326201941189868628
+    second: New_Evil_Celestia_Skill_1_61
+  - first:
+      213: -6225204844292356987
+    second: New_Evil_Celestia_Skill_1_62
+  - first:
+      213: 1527656850264099266
+    second: New_Evil_Celestia_Skill_1_63
+  - first:
+      213: -6370779761951063375
+    second: New_Evil_Celestia_Skill_1_64
+  - first:
+      213: -2017857183796126457
+    second: New_Evil_Celestia_Skill_1_65
+  - first:
+      213: 7358950891088760219
+    second: New_Evil_Celestia_Skill_1_66
+  - first:
+      213: 4680901016329146750
+    second: New_Evil_Celestia_Skill_1_67
+  - first:
+      213: -6898833960801446120
+    second: New_Evil_Celestia_Skill_1_68
+  - first:
+      213: -8513168454418233545
+    second: New_Evil_Celestia_Skill_1_69
+  - first:
+      213: -1928357496470948627
+    second: New_Evil_Celestia_Skill_1_70
+  - first:
+      213: -5964416110373797130
+    second: New_Evil_Celestia_Skill_1_71
+  - first:
+      213: 4856678414975765824
+    second: New_Evil_Celestia_Skill_1_72
+  - first:
+      213: 3723776227847402638
+    second: New_Evil_Celestia_Skill_1_73
+  - first:
+      213: 3593086492043552854
+    second: New_Evil_Celestia_Skill_1_74
+  - first:
+      213: -3893658097470579109
+    second: New_Evil_Celestia_Skill_1_75
+  - first:
+      213: 9125482502141949362
+    second: New_Evil_Celestia_Skill_1_76
+  - first:
+      213: -8756550700995427236
+    second: New_Evil_Celestia_Skill_1_77
+  - first:
+      213: 4166141546097796910
+    second: New_Evil_Celestia_Skill_1_78
+  - first:
+      213: -1720067517473525678
+    second: New_Evil_Celestia_Skill_1_79
+  - first:
+      213: 2701039534308315751
+    second: New_Evil_Celestia_Skill_1_80
+  - first:
+      213: -6963340008779175965
+    second: New_Evil_Celestia_Skill_1_81
+  - first:
+      213: 3376300654128862733
+    second: New_Evil_Celestia_Skill_1_82
+  - first:
+      213: -4030782500665493984
+    second: New_Evil_Celestia_Skill_1_83
+  - first:
+      213: 8661661264656633322
+    second: New_Evil_Celestia_Skill_1_84
+  - first:
+      213: -5965359144101039369
+    second: New_Evil_Celestia_Skill_1_85
+  - first:
+      213: 6077559546234593635
+    second: New_Evil_Celestia_Skill_1_86
+  - first:
+      213: 4671150294210565355
+    second: New_Evil_Celestia_Skill_1_87
+  - first:
+      213: 6409389217995240414
+    second: New_Evil_Celestia_Skill_1_88
+  - first:
+      213: -1972742165264465366
+    second: New_Evil_Celestia_Skill_1_89
+  - first:
+      213: -6899461145857739268
+    second: New_Evil_Celestia_Skill_1_90
+  - first:
+      213: -2456140190402157996
+    second: New_Evil_Celestia_Skill_1_91
+  - first:
+      213: 1954987858798657943
+    second: New_Evil_Celestia_Skill_1_92
+  - first:
+      213: -5761810147128347930
+    second: New_Evil_Celestia_Skill_1_93
+  - first:
+      213: 4871441612822677511
+    second: New_Evil_Celestia_Skill_1_94
+  - first:
+      213: 6104868305203752906
+    second: New_Evil_Celestia_Skill_1_95
+  - first:
+      213: 3555667237406933790
+    second: New_Evil_Celestia_Skill_1_96
+  - first:
+      213: -8125573420829135628
+    second: New_Evil_Celestia_Skill_1_97
+  - first:
+      213: -1259701035040861905
+    second: New_Evil_Celestia_Skill_1_98
+  - first:
+      213: -4888676113756878728
+    second: New_Evil_Celestia_Skill_1_99
+  - first:
+      213: -1391114437011937538
+    second: New_Evil_Celestia_Skill_1_100
+  - first:
+      213: 8610104006881571726
+    second: New_Evil_Celestia_Skill_1_101
+  - first:
+      213: -6388958755528009773
+    second: New_Evil_Celestia_Skill_1_102
+  - first:
+      213: 6906247557394121479
+    second: New_Evil_Celestia_Skill_1_103
+  - first:
+      213: -6269796399695722012
+    second: New_Evil_Celestia_Skill_1_104
+  - first:
+      213: 1072909685372334306
+    second: New_Evil_Celestia_Skill_1_105
+  - first:
+      213: -5246548201400081542
+    second: New_Evil_Celestia_Skill_1_106
+  - first:
+      213: -6759569570730907418
+    second: New_Evil_Celestia_Skill_1_107
+  - first:
+      213: -8375486266564068624
+    second: New_Evil_Celestia_Skill_1_108
+  - first:
+      213: -4619702185547723585
+    second: New_Evil_Celestia_Skill_1_109
+  - first:
+      213: -5075574336507106056
+    second: New_Evil_Celestia_Skill_1_110
+  - first:
+      213: -3893652613696122005
+    second: New_Evil_Celestia_Skill_1_111
+  - first:
+      213: 8204121253868136109
+    second: New_Evil_Celestia_Skill_1_112
+  - first:
+      213: 3466574541569076132
+    second: New_Evil_Celestia_Skill_1_113
+  - first:
+      213: -4824602698606037013
+    second: New_Evil_Celestia_Skill_1_114
+  - first:
+      213: 9045416359289072148
+    second: New_Evil_Celestia_Skill_1_115
+  - first:
+      213: 1394215349426225897
+    second: New_Evil_Celestia_Skill_1_116
+  - first:
+      213: -2166168672930260269
+    second: New_Evil_Celestia_Skill_1_117
+  - first:
+      213: 1304387078311469369
+    second: New_Evil_Celestia_Skill_1_118
+  - first:
+      213: -862066451491786283
+    second: New_Evil_Celestia_Skill_1_119
+  - first:
+      213: -8742543058413975616
+    second: New_Evil_Celestia_Skill_1_120
+  - first:
+      213: -4650442460017819507
+    second: New_Evil_Celestia_Skill_1_121
+  - first:
+      213: 2267650659603580731
+    second: New_Evil_Celestia_Skill_1_122
+  - first:
+      213: 4181984946058776063
+    second: New_Evil_Celestia_Skill_1_123
+  - first:
+      213: -6784874123791827484
+    second: New_Evil_Celestia_Skill_1_124
+  - first:
+      213: 1409419749353058501
+    second: New_Evil_Celestia_Skill_1_125
+  - first:
+      213: -4732675905658696613
+    second: New_Evil_Celestia_Skill_1_126
+  - first:
+      213: 2260950258860553909
+    second: New_Evil_Celestia_Skill_1_127
+  - first:
+      213: 1908377087104939083
+    second: New_Evil_Celestia_Skill_1_128
+  - first:
+      213: -4001608166236275159
+    second: New_Evil_Celestia_Skill_1_129
+  - first:
+      213: -1919781971407652404
+    second: New_Evil_Celestia_Skill_1_130
+  - first:
+      213: 3054252214419681306
+    second: New_Evil_Celestia_Skill_1_131
+  - first:
+      213: 8844876786029909792
+    second: New_Evil_Celestia_Skill_1_132
+  - first:
+      213: 112542184459659878
+    second: New_Evil_Celestia_Skill_1_133
+  - first:
+      213: 39917934643902240
+    second: New_Evil_Celestia_Skill_1_134
+  - first:
+      213: 5091880017567920501
+    second: New_Evil_Celestia_Skill_1_135
+  - first:
+      213: 1753558590957612386
+    second: New_Evil_Celestia_Skill_1_136
+  - first:
+      213: 5551328862057036669
+    second: New_Evil_Celestia_Skill_1_137
+  - first:
+      213: 5588888148652008448
+    second: New_Evil_Celestia_Skill_1_138
+  - first:
+      213: 5089317872662783158
+    second: New_Evil_Celestia_Skill_1_139
+  - first:
+      213: -4069389964346847329
+    second: New_Evil_Celestia_Skill_1_140
+  - first:
+      213: 6420380338786645086
+    second: New_Evil_Celestia_Skill_1_141
+  - first:
+      213: 3872829296552268291
+    second: New_Evil_Celestia_Skill_1_142
+  - first:
+      213: -4608518211232640559
+    second: New_Evil_Celestia_Skill_1_143
+  - first:
+      213: 6565279220915824297
+    second: New_Evil_Celestia_Skill_1_144
+  - first:
+      213: 8787043493844253151
+    second: New_Evil_Celestia_Skill_1_145
+  - first:
+      213: 3753487269705088772
+    second: New_Evil_Celestia_Skill_1_146
+  - first:
+      213: -7662601304639656754
+    second: New_Evil_Celestia_Skill_1_147
+  - first:
+      213: -4429618472934700672
+    second: New_Evil_Celestia_Skill_1_148
+  - first:
+      213: 7586622614325568610
+    second: New_Evil_Celestia_Skill_1_149
+  - first:
+      213: 1854879910843124338
+    second: New_Evil_Celestia_Skill_1_150
+  - first:
+      213: -8950899851095201206
+    second: New_Evil_Celestia_Skill_1_151
+  - first:
+      213: 3663476414413208074
+    second: New_Evil_Celestia_Skill_1_152
+  - first:
+      213: -6030103148981278308
+    second: New_Evil_Celestia_Skill_1_153
+  - first:
+      213: 1444345309677242932
+    second: New_Evil_Celestia_Skill_1_154
+  - first:
+      213: -4684737599102735034
+    second: New_Evil_Celestia_Skill_1_155
+  - first:
+      213: -8822989442301706525
+    second: New_Evil_Celestia_Skill_1_156
+  - first:
+      213: 4417616242423286364
+    second: New_Evil_Celestia_Skill_1_157
+  - first:
+      213: 665344058707313342
+    second: New_Evil_Celestia_Skill_1_158
+  - first:
+      213: -3642418581400634524
+    second: New_Evil_Celestia_Skill_1_159
+  - first:
+      213: 3027186174427711671
+    second: New_Evil_Celestia_Skill_1_160
+  - first:
+      213: -6893599200225622911
+    second: New_Evil_Celestia_Skill_1_161
+  - first:
+      213: -7944065116732902318
+    second: New_Evil_Celestia_Skill_1_162
+  - first:
+      213: -6009274735853541923
+    second: New_Evil_Celestia_Skill_1_163
+  - first:
+      213: -4153153763952072425
+    second: New_Evil_Celestia_Skill_1_164
+  - first:
+      213: 2345122219350053365
+    second: New_Evil_Celestia_Skill_1_165
+  - first:
+      213: -7226732402421276847
+    second: New_Evil_Celestia_Skill_1_166
+  - first:
+      213: 8032722867560347176
+    second: New_Evil_Celestia_Skill_1_167
+  - first:
+      213: -4544014635562591102
+    second: New_Evil_Celestia_Skill_1_168
+  - first:
+      213: 9013102893714921067
+    second: New_Evil_Celestia_Skill_1_169
+  - first:
+      213: -1623434051476403374
+    second: New_Evil_Celestia_Skill_1_170
+  - first:
+      213: 7584157097720953907
+    second: New_Evil_Celestia_Skill_1_171
+  - first:
+      213: 6168587843411421847
+    second: New_Evil_Celestia_Skill_1_172
+  - first:
+      213: 8370561847843353648
+    second: New_Evil_Celestia_Skill_1_173
+  - first:
+      213: 4388671748198570381
+    second: New_Evil_Celestia_Skill_1_174
+  - first:
+      213: -8158277953972939667
+    second: New_Evil_Celestia_Skill_1_175
+  - first:
+      213: 7741607848798960834
+    second: New_Evil_Celestia_Skill_1_176
+  - first:
+      213: -1626431300277879395
+    second: New_Evil_Celestia_Skill_1_177
+  - first:
+      213: -8137741550360471861
+    second: New_Evil_Celestia_Skill_1_178
+  - first:
+      213: -8147781131086368464
+    second: New_Evil_Celestia_Skill_1_179
+  - first:
+      213: 2683751276245535298
+    second: New_Evil_Celestia_Skill_1_180
+  - first:
+      213: 6463851945816190110
+    second: New_Evil_Celestia_Skill_1_181
+  - first:
+      213: -7180936188181206122
+    second: New_Evil_Celestia_Skill_1_182
+  - first:
+      213: -7336333011989241377
+    second: New_Evil_Celestia_Skill_1_183
+  - first:
+      213: -3658604384842872993
+    second: New_Evil_Celestia_Skill_1_184
+  - first:
+      213: -1402884501710982381
+    second: New_Evil_Celestia_Skill_1_185
+  - first:
+      213: -4532805244120080629
+    second: New_Evil_Celestia_Skill_1_186
+  - first:
+      213: -1516090677153682970
+    second: New_Evil_Celestia_Skill_1_187
+  - first:
+      213: -7396110521344619808
+    second: New_Evil_Celestia_Skill_1_188
+  - first:
+      213: -4011000197450195020
+    second: New_Evil_Celestia_Skill_1_189
+  - first:
+      213: -5179928097220125229
+    second: New_Evil_Celestia_Skill_1_190
+  - first:
+      213: 3099906881683647548
+    second: New_Evil_Celestia_Skill_1_191
+  - first:
+      213: 2841836980491480470
+    second: New_Evil_Celestia_Skill_1_192
+  - first:
+      213: 714409832761815729
+    second: New_Evil_Celestia_Skill_1_193
+  - first:
+      213: 7697714202725743510
+    second: New_Evil_Celestia_Skill_1_194
+  - first:
+      213: -295815177009297935
+    second: New_Evil_Celestia_Skill_1_195
+  - first:
+      213: 7134885308681353618
+    second: New_Evil_Celestia_Skill_1_196
+  - first:
+      213: -3429708879024248579
+    second: New_Evil_Celestia_Skill_1_197
+  - first:
+      213: 8871511359650132768
+    second: New_Evil_Celestia_Skill_1_198
+  - first:
+      213: 9029510943644587871
+    second: New_Evil_Celestia_Skill_1_199
+  - first:
+      213: -4696315362726581174
+    second: New_Evil_Celestia_Skill_1_200
+  - first:
+      213: -7977101608182659295
+    second: New_Evil_Celestia_Skill_1_201
+  - first:
+      213: -3993861851935801094
+    second: New_Evil_Celestia_Skill_1_202
+  - first:
+      213: 1824598734960781936
+    second: New_Evil_Celestia_Skill_1_203
+  - first:
+      213: 3060491411939247024
+    second: New_Evil_Celestia_Skill_1_204
+  - first:
+      213: 222880466702971764
+    second: New_Evil_Celestia_Skill_1_205
+  - first:
+      213: -3671239734466275974
+    second: New_Evil_Celestia_Skill_1_206
+  - first:
+      213: -123948082259354219
+    second: New_Evil_Celestia_Skill_1_207
+  - first:
+      213: 4019494986659503341
+    second: New_Evil_Celestia_Skill_1_208
+  - first:
+      213: -7961716044941776625
+    second: New_Evil_Celestia_Skill_1_209
+  - first:
+      213: -9195545599851466501
+    second: New_Evil_Celestia_Skill_1_210
+  - first:
+      213: -4383556526187566146
+    second: New_Evil_Celestia_Skill_1_211
+  - first:
+      213: -5043160430395754117
+    second: New_Evil_Celestia_Skill_1_212
+  - first:
+      213: -4065166652399867474
+    second: New_Evil_Celestia_Skill_1_213
+  - first:
+      213: -3037114296541545689
+    second: New_Evil_Celestia_Skill_1_214
+  - first:
+      213: -2303747869512961296
+    second: New_Evil_Celestia_Skill_1_215
+  - first:
+      213: 3884278051456021239
+    second: New_Evil_Celestia_Skill_1_216
+  - first:
+      213: 3376944256880971671
+    second: New_Evil_Celestia_Skill_1_217
+  - first:
+      213: -5466075601996067541
+    second: New_Evil_Celestia_Skill_1_218
+  - first:
+      213: -8558604422935325599
+    second: New_Evil_Celestia_Skill_1_219
+  - first:
+      213: -3089159653824106464
+    second: New_Evil_Celestia_Skill_1_220
+  - first:
+      213: -4923202153181512491
+    second: New_Evil_Celestia_Skill_1_221
+  - first:
+      213: -8990995169376604738
+    second: New_Evil_Celestia_Skill_1_222
+  - first:
+      213: 6646132050189247859
+    second: New_Evil_Celestia_Skill_1_223
+  - first:
+      213: 3037332410855303072
+    second: New_Evil_Celestia_Skill_1_224
+  - first:
+      213: -676619728246097780
+    second: New_Evil_Celestia_Skill_1_225
+  - first:
+      213: 8396068399060706561
+    second: New_Evil_Celestia_Skill_1_226
+  - first:
+      213: 6268008349306395298
+    second: New_Evil_Celestia_Skill_1_227
+  - first:
+      213: -4050153011771977665
+    second: New_Evil_Celestia_Skill_1_228
+  - first:
+      213: -9129961207810497810
+    second: New_Evil_Celestia_Skill_1_229
+  - first:
+      213: -7237203545163420
+    second: New_Evil_Celestia_Skill_1_230
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 658
+        width: 44
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 20fb467548585ffd0800000000000000
+      internalID: -2308792430509113598
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_1
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 659
+        width: 44
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac87a3c20c1adb6e0800000000000000
+      internalID: -1820120827639990070
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_2
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 686
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 272c5a379ba7027f0800000000000000
+      internalID: -639376210158828942
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_3
+      rect:
+        serializedVersion: 2
+        x: 521
+        y: 660
+        width: 31
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3a6a6893429ddab00800000000000000
+      internalID: 841567454995326627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_4
+      rect:
+        serializedVersion: 2
+        x: 758
+        y: 689
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d5a1eb634e2bfed0800000000000000
+      internalID: -2379257111027538472
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_5
+      rect:
+        serializedVersion: 2
+        x: 771
+        y: 661
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 280c5f6942edda710800000000000000
+      internalID: 1706264082576162946
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_6
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 685
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 790a55e19c9146280800000000000000
+      internalID: -9051080999519805289
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_7
+      rect:
+        serializedVersion: 2
+        x: 1008
+        y: 691
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b26f6f1f94283240800000000000000
+      internalID: 4771604071044833974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_8
+      rect:
+        serializedVersion: 2
+        x: 1021
+        y: 661
+        width: 24
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b222a11850eca80800000000000000
+      internalID: -8444806199225734294
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_9
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 686
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 676ab9d7c1eabf410800000000000000
+      internalID: 1511993537302603382
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_10
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 650
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e32580619795ec360800000000000000
+      internalID: 7191784031552819774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_11
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 650
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6311d31dfc7d2e590800000000000000
+      internalID: -7646311929753038538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_12
+      rect:
+        serializedVersion: 2
+        x: 528
+        y: 650
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 98ed85c0f0b1fc430800000000000000
+      internalID: 3805289961596968585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_13
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 650
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3f99c5f4c79cc18b0800000000000000
+      internalID: -5180043935638316557
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_14
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 650
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 533eeb2d63ebc5740800000000000000
+      internalID: 5142194017223500597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_15
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 627
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f6386f94cc96d2530800000000000000
+      internalID: 3831835184097297263
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_16
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 597
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f2407e140706a460800000000000000
+      internalID: 7252491964198699765
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_17
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 622
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc2f1ef1ae9502470800000000000000
+      internalID: 8367786969746502348
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_18
+      rect:
+        serializedVersion: 2
+        x: 261
+        y: 627
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 041bba23f77092090800000000000000
+      internalID: -8058901815310438080
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_19
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 597
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d2e68f765ea20d50800000000000000
+      internalID: 6702110882010686164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_20
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 623
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 036cd46ac4ef0bd70800000000000000
+      internalID: 9057018455803151920
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_21
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 597
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d2dca2f4274c9afc0800000000000000
+      internalID: -3483036841560847059
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_22
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 623
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5342468f949263ed0800000000000000
+      internalID: -2434713150870510539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_23
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 597
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da195f94b31e49320800000000000000
+      internalID: 2563921732640805293
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_24
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 623
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1d449d1a55eff970800000000000000
+      internalID: 8790997172856573210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_25
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 626
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba05b25a8ffb7f9a0800000000000000
+      internalID: -6199275287408324437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_26
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 597
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee3c3d10cdde09d50800000000000000
+      internalID: 6742150171352876014
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_27
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 623
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 01dbeec9fc93b5a20800000000000000
+      internalID: 3052096736327548176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_28
+      rect:
+        serializedVersion: 2
+        x: 1180
+        y: 623
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2cf6f54cc8fc94700800000000000000
+      internalID: 525179035062333378
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_29
+      rect:
+        serializedVersion: 2
+        x: 1226
+        y: 626
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7887335c455313470800000000000000
+      internalID: 8372531820460472455
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_30
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 586
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc050e29cf671ca10800000000000000
+      internalID: 1927952942659293388
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_31
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 586
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8e023e35516d3d810800000000000000
+      internalID: 1789008864086270184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_32
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 586
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82b052f359493e5f0800000000000000
+      internalID: -728575345973458136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_33
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 586
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e4c1eff59ee4fba0800000000000000
+      internalID: -6055953270895950622
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_34
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 586
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5fddc1008d7eb6790800000000000000
+      internalID: -7535674636573549067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_35
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 533
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 332458550bbc3abf0800000000000000
+      internalID: -314183590776323533
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_36
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 559
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b7cc92a99612bec0800000000000000
+      internalID: -3552752306927908935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_37
+      rect:
+        serializedVersion: 2
+        x: 177
+        y: 558
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b02c098369e335b10800000000000000
+      internalID: 1968986277006066187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_38
+      rect:
+        serializedVersion: 2
+        x: 223
+        y: 559
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 756d28d06d54621b0800000000000000
+      internalID: -5681777094229305769
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_39
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 533
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f098883175772edb0800000000000000
+      internalID: -4764114239930988273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_40
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 559
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 13c4302fb1b001c30800000000000000
+      internalID: 4327971456555371569
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_41
+      rect:
+        serializedVersion: 2
+        x: 427
+        y: 558
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8f926124f3714570800000000000000
+      internalID: 8449161868293087118
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_42
+      rect:
+        serializedVersion: 2
+        x: 472
+        y: 558
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9665d3145967f6c60800000000000000
+      internalID: 7813594261927843433
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_43
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 533
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df1cf847fb8d407e0800000000000000
+      internalID: -1800075634235424259
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_44
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 559
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a13d09331bcac0580800000000000000
+      internalID: -8859516489870290150
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_45
+      rect:
+        serializedVersion: 2
+        x: 677
+        y: 558
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8a9dc49a0ec098380800000000000000
+      internalID: -8968623023879038552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_46
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 558
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88d34635c38ea1e40800000000000000
+      internalID: 5628066030147616136
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_47
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 533
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2aaa1bedbb252e30800000000000000
+      internalID: 4478033499183032879
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_48
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 559
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: adfdd6c7be5d734e0800000000000000
+      internalID: -2001896301961289766
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_49
+      rect:
+        serializedVersion: 2
+        x: 927
+        y: 558
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d74a536a943822870800000000000000
+      internalID: 8656625786103899261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_50
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 558
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0900a54119428e970800000000000000
+      internalID: 8784311278716453008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_51
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 533
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f554a89cffec90b0800000000000000
+      internalID: -5720433558495668751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_52
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 559
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee322297533148650800000000000000
+      internalID: 6234128904574084078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_53
+      rect:
+        serializedVersion: 2
+        x: 1175
+        y: 560
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 221e6fc9593fede30800000000000000
+      internalID: 4530326099090399522
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_54
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 560
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a8ff385490552b030800000000000000
+      internalID: 3508960557984382858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_55
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 522
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69c9cbc0db6251790800000000000000
+      internalID: -7560093806067147626
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_56
+      rect:
+        serializedVersion: 2
+        x: 226
+        y: 519
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 593084ded723e4860800000000000000
+      internalID: 7516000344561157013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_57
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 522
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c13354ad80b663870800000000000000
+      internalID: 8662228619059606300
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_58
+      rect:
+        serializedVersion: 2
+        x: 433
+        y: 519
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9742cba4624d34eb0800000000000000
+      internalID: -4736709122135939975
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_59
+      rect:
+        serializedVersion: 2
+        x: 473
+        y: 516
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cfa6a515be9f18b80800000000000000
+      internalID: -8394153441364382980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_60
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 522
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e3843066dfa0e470800000000000000
+      internalID: 8421924638454744032
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_61
+      rect:
+        serializedVersion: 2
+        x: 680
+        y: 516
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45c36d3ea0b092e20800000000000000
+      internalID: 3326201941189868628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_62
+      rect:
+        serializedVersion: 2
+        x: 722
+        y: 513
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 584c9e93d21ab99a0800000000000000
+      internalID: -6225204844292356987
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_63
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 522
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2c90faabfc3533510800000000000000
+      internalID: 1527656850264099266
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_64
+      rect:
+        serializedVersion: 2
+        x: 930
+        y: 513
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b2c8a27f817697a0800000000000000
+      internalID: -6370779761951063375
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_65
+      rect:
+        serializedVersion: 2
+        x: 972
+        y: 513
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 70d9c5815912ff3e0800000000000000
+      internalID: -2017857183796126457
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_66
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 522
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9dc3e698de302660800000000000000
+      internalID: 7358950891088760219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_67
+      rect:
+        serializedVersion: 2
+        x: 1178
+        y: 511
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e7150138ca6e5f040800000000000000
+      internalID: 4680901016329146750
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_68
+      rect:
+        serializedVersion: 2
+        x: 1224
+        y: 511
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8175702701b6240a0800000000000000
+      internalID: -6898833960801446120
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_69
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 469
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737075935662bd980800000000000000
+      internalID: -8513168454418233545
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_70
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 495
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: de433e6e2191d35e0800000000000000
+      internalID: -1928357496470948627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_71
+      rect:
+        serializedVersion: 2
+        x: 175
+        y: 496
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6f28d8006232a3da0800000000000000
+      internalID: -5964416110373797130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_72
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 496
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04d00f06943666340800000000000000
+      internalID: 4856678414975765824
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_73
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 469
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e8473e3ffb28da330800000000000000
+      internalID: 3723776227847402638
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_74
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 495
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 658a285a0253dd130800000000000000
+      internalID: 3593086492043552854
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_75
+      rect:
+        serializedVersion: 2
+        x: 425
+        y: 496
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5e517ff692f6f9c0800000000000000
+      internalID: -3893658097470579109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_76
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 496
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2b5b630acf934ae70800000000000000
+      internalID: 9125482502141949362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_77
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 469
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c544879188b7a7680800000000000000
+      internalID: -8756550700995427236
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_78
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 495
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e27e72bb9ab11d930800000000000000
+      internalID: 4166141546097796910
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_79
+      rect:
+        serializedVersion: 2
+        x: 675
+        y: 496
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2507d47c4b71128e0800000000000000
+      internalID: -1720067517473525678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_80
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 496
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 762dbbe45250c7520800000000000000
+      internalID: 2701039534308315751
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_81
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 469
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e7a376c72f3d5f90800000000000000
+      internalID: -6963340008779175965
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_82
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 495
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d0615487e870bde20800000000000000
+      internalID: 3376300654128862733
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_83
+      rect:
+        serializedVersion: 2
+        x: 933
+        y: 488
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 026f8f0fba8cf08c0800000000000000
+      internalID: -4030782500665493984
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_84
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 488
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: aed8e9c5707643870800000000000000
+      internalID: 8661661264656633322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_85
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 469
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2ba3ad679c63da0800000000000000
+      internalID: -5965359144101039369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_86
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 495
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 361e89ef434d75450800000000000000
+      internalID: 6077559546234593635
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_87
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 458
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be4d1ea917243d040800000000000000
+      internalID: 4671150294210565355
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_88
+      rect:
+        serializedVersion: 2
+        x: 178
+        y: 447
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ed333dd0989b2f850800000000000000
+      internalID: 6409389217995240414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_89
+      rect:
+        serializedVersion: 2
+        x: 224
+        y: 447
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a220af5e3796f94e0800000000000000
+      internalID: -1972742165264465366
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_90
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 458
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf53a8b84a03040a0800000000000000
+      internalID: -6899461145857739268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_91
+      rect:
+        serializedVersion: 2
+        x: 428
+        y: 447
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 452e48092890aedd0800000000000000
+      internalID: -2456140190402157996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_92
+      rect:
+        serializedVersion: 2
+        x: 474
+        y: 447
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79145ef7913812b10800000000000000
+      internalID: 1954987858798657943
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_93
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 458
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e27c25d230f900b0800000000000000
+      internalID: -5761810147128347930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_94
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 447
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7080a5c3656da9340800000000000000
+      internalID: 4871441612822677511
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_95
+      rect:
+        serializedVersion: 2
+        x: 724
+        y: 447
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: acfe53ce069d8b450800000000000000
+      internalID: 6104868305203752906
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_96
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 458
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e1382218384485130800000000000000
+      internalID: 3555667237406933790
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_97
+      rect:
+        serializedVersion: 2
+        x: 936
+        y: 455
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4fcaf1f560a2c3f80800000000000000
+      internalID: -8125573420829135628
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_98
+      rect:
+        serializedVersion: 2
+        x: 966
+        y: 455
+        width: 14
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f2192333594a48ee0800000000000000
+      internalID: -1259701035040861905
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_99
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 458
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8788591d9fee72cb0800000000000000
+      internalID: -4888676113756878728
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_100
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 464
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ef66cfb3ac4c1bce0800000000000000
+      internalID: -1391114437011937538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_101
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 405
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e83f759d9fb3d7770800000000000000
+      internalID: 8610104006881571726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_102
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 431
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3d7912cacdbd557a0800000000000000
+      internalID: -6388958755528009773
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_103
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 405
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 703c265009be7df50800000000000000
+      internalID: 6906247557394121479
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_104
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 431
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4e90d1ea4653df8a0800000000000000
+      internalID: -6269796399695722012
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_105
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 405
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e0b1b0acadb3ee00800000000000000
+      internalID: 1072909685372334306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_106
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 431
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a73659e45348037b0800000000000000
+      internalID: -5246548201400081542
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_107
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 405
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e86b060a4f2132a0800000000000000
+      internalID: -6759569570730907418
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_108
+      rect:
+        serializedVersion: 2
+        x: 785
+        y: 433
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fa3944ad9b44cb80800000000000000
+      internalID: -8375486266564068624
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_109
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 405
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbc0556a65583efb0800000000000000
+      internalID: -4619702185547723585
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_110
+      rect:
+        serializedVersion: 2
+        x: 1031
+        y: 437
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fca7615800ff89b0800000000000000
+      internalID: -5075574336507106056
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_111
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 394
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b631fd9c397f6f9c0800000000000000
+      internalID: -3893652613696122005
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_112
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 400
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da6ea0720d4ead170800000000000000
+      internalID: 8204121253868136109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_113
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 394
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4ab23a9cd2fbb1030800000000000000
+      internalID: 3466574541569076132
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_114
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 400
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: be7323f48619b0db0800000000000000
+      internalID: -4824602698606037013
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_115
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 394
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 41aaeec0146c78d70800000000000000
+      internalID: 9045416359289072148
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_116
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 400
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9e282f2397f395310800000000000000
+      internalID: 1394215349426225897
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_117
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 394
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3da996e911930f1e0800000000000000
+      internalID: -2166168672930260269
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_118
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 400
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9316d54032d1a1210800000000000000
+      internalID: 1304387078311469369
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_119
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 394
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5d1fc0a31235904f0800000000000000
+      internalID: -862066451491786283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_120
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 400
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0c78da9886f3ca680800000000000000
+      internalID: -8742543058413975616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_121
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 341
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d808e32c83f467fb0800000000000000
+      internalID: -4650442460017819507
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_122
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 368
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b370a58a240587f10800000000000000
+      internalID: 2267650659603580731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_123
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 341
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ffd4dddb625690a30800000000000000
+      internalID: 4181984946058776063
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_124
+      rect:
+        serializedVersion: 2
+        x: 290
+        y: 365
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4edf5a5aee847d1a0800000000000000
+      internalID: -6784874123791827484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_125
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 341
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5c0fb9b6bc34f8310800000000000000
+      internalID: 1409419749353058501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_126
+      rect:
+        serializedVersion: 2
+        x: 545
+        y: 366
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b5cc92ea658225eb0800000000000000
+      internalID: -4732675905658696613
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_127
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 341
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b6f53a0842806f10800000000000000
+      internalID: 2260950258860553909
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_128
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 341
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b44726689daeb7a10800000000000000
+      internalID: 1908377087104939083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_129
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 330
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 92e3f21039e6778c0800000000000000
+      internalID: -4001608166236275159
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_130
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 336
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cc93c0ce7709b55e0800000000000000
+      internalID: -1919781971407652404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_131
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 330
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a107fe6f432e26a20800000000000000
+      internalID: 3054252214419681306
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_132
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 336
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027596123905fba70800000000000000
+      internalID: 8844876786029909792
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_133
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 330
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 66ae6fe3584df8100800000000000000
+      internalID: 112542184459659878
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_134
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 336
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 027fd9a6621dd8000800000000000000
+      internalID: 39917934643902240
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_135
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 330
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 571bb06e5edf9a640800000000000000
+      internalID: 5091880017567920501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_136
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 336
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26decda6f34e55810800000000000000
+      internalID: 1753558590957612386
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_137
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 330
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7b784610384a0d40800000000000000
+      internalID: 5551328862057036669
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_138
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 336
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0042bc5f828bf8d40800000000000000
+      internalID: 5588888148652008448
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_139
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 277
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b4ac1d04a3e0a640800000000000000
+      internalID: 5089317872662783158
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_140
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 277
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f9f0192536f9687c0800000000000000
+      internalID: -4069389964346847329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_141
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 277
+        width: 23
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e54b748c6e5c91950800000000000000
+      internalID: 6420380338786645086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_142
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 277
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 30259b0e9bd0fb530800000000000000
+      internalID: 3872829296552268291
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_143
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 277
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1d15f869a114b00c0800000000000000
+      internalID: -4608518211232640559
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_144
+      rect:
+        serializedVersion: 2
+        x: 1035
+        y: 310
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a6e0f5caae8c1b50800000000000000
+      internalID: 6565279220915824297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_145
+      rect:
+        serializedVersion: 2
+        x: 150
+        y: 284
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd97e7c7089d1f970800000000000000
+      internalID: 8787043493844253151
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_146
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 272
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 40ff8b3f8c0171430800000000000000
+      internalID: 3753487269705088772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_147
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 284
+        width: 19
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ecc228d26b8f8a590800000000000000
+      internalID: -7662601304639656754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_148
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 272
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 089083ec775d682c0800000000000000
+      internalID: -4429618472934700672
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_149
+      rect:
+        serializedVersion: 2
+        x: 660
+        y: 272
+        width: 89
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26422d37219194960800000000000000
+      internalID: 7586622614325568610
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_150
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 272
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a00da837bddb910800000000000000
+      internalID: 1854879910843124338
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_151
+      rect:
+        serializedVersion: 2
+        x: 982
+        y: 285
+        width: 15
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4aaf53620408c380800000000000000
+      internalID: -8950899851095201206
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_152
+      rect:
+        serializedVersion: 2
+        x: 1192
+        y: 272
+        width: 57
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a0afe14936847d230800000000000000
+      internalID: 3663476414413208074
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_153
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 266
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c99a1068225c05ca0800000000000000
+      internalID: -6030103148981278308
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_154
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 266
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 43a405c18685b0410800000000000000
+      internalID: 1444345309677242932
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_155
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 266
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64da09379f77cfeb0800000000000000
+      internalID: -4684737599102735034
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_156
+      rect:
+        serializedVersion: 2
+        x: 779
+        y: 266
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3eeb59239d17e8580800000000000000
+      internalID: -8822989442301706525
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_157
+      rect:
+        serializedVersion: 2
+        x: 1029
+        y: 266
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c5ac2a321968e4d30800000000000000
+      internalID: 4417616242423286364
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_158
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 213
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eb28aa075e6cb3900800000000000000
+      internalID: 665344058707313342
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_159
+      rect:
+        serializedVersion: 2
+        x: 36
+        y: 239
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46b355c3997837dc0800000000000000
+      internalID: -3642418581400634524
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_160
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 213
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7b8ccb379c9b20a20800000000000000
+      internalID: 3027186174427711671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_161
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 238
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 18482ae1d040550a0800000000000000
+      internalID: -6893599200225622911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_162
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 213
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2543094add201c190800000000000000
+      internalID: -7944065116732902318
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_163
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 238
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dd568bb5774ca9ca0800000000000000
+      internalID: -6009274735853541923
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_164
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 212
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7196f02f7a80d56c0800000000000000
+      internalID: -4153153763952072425
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_165
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 237
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5f15c37cb3c8b8020800000000000000
+      internalID: 2345122219350053365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_166
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 211
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 15fdfda3b2d75bb90800000000000000
+      internalID: -7226732402421276847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_167
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 236
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 826771c83e6f97f60800000000000000
+      internalID: 8032722867560347176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_168
+      rect:
+        serializedVersion: 2
+        x: 29
+        y: 202
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 28c9d11a3ca60f0c0800000000000000
+      internalID: -4544014635562591102
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_169
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 208
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b665cef0459f41d70800000000000000
+      internalID: 9013102893714921067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_170
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 202
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25bc97dd4576879e0800000000000000
+      internalID: -1623434051476403374
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_171
+      rect:
+        serializedVersion: 2
+        x: 442
+        y: 208
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 33c3a62a2b6504960800000000000000
+      internalID: 7584157097720953907
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_172
+      rect:
+        serializedVersion: 2
+        x: 529
+        y: 202
+        width: 10
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79aa45406f93b9550800000000000000
+      internalID: 6168587843411421847
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_173
+      rect:
+        serializedVersion: 2
+        x: 692
+        y: 208
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 034f327c6a53a2470800000000000000
+      internalID: 8370561847843353648
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_174
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 202
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d891b2be3b1b7ec30800000000000000
+      internalID: 4388671748198570381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_175
+      rect:
+        serializedVersion: 2
+        x: 942
+        y: 208
+        width: 32
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d64da8edc69f7ce80800000000000000
+      internalID: -8158277953972939667
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_176
+      rect:
+        serializedVersion: 2
+        x: 1028
+        y: 202
+        width: 12
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ccb90a5257bf6b60800000000000000
+      internalID: 7741607848798960834
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_177
+      rect:
+        serializedVersion: 2
+        x: 1189
+        y: 208
+        width: 39
+        height: 29
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9d3c5f7951cd69e0800000000000000
+      internalID: -1626431300277879395
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_178
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 146
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bc6d3d0fc2fe01f80800000000000000
+      internalID: -8137741550360471861
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_179
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 171
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 03177f5ea344dee80800000000000000
+      internalID: -8147781131086368464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_180
+      rect:
+        serializedVersion: 2
+        x: 171
+        y: 138
+        width: 76
+        height: 43
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 24acd1e01999e3520800000000000000
+      internalID: 2683751276245535298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_181
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 146
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9c6717091734b950800000000000000
+      internalID: 6463851945816190110
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_182
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 171
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b26b44590385c90800000000000000
+      internalID: -7180936188181206122
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_183
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 136
+        width: 89
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fd1e862cefb103a90800000000000000
+      internalID: -7336333011989241377
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_184
+      rect:
+        serializedVersion: 2
+        x: 523
+        y: 146
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5701c332b60a3dc0800000000000000
+      internalID: -3658604384842872993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_185
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 171
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 313bd9e7af3f78ce0800000000000000
+      internalID: -1402884501710982381
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_186
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 136
+        width: 89
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b0fd13475ad3811c0800000000000000
+      internalID: -4532805244120080629
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_187
+      rect:
+        serializedVersion: 2
+        x: 773
+        y: 146
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e929fccf83c5fae0800000000000000
+      internalID: -1516090677153682970
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_188
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 171
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0ea89b7caacbb5990800000000000000
+      internalID: -7396110521344619808
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_189
+      rect:
+        serializedVersion: 2
+        x: 912
+        y: 136
+        width: 89
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4bf95f452901658c0800000000000000
+      internalID: -4011000197450195020
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_190
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 146
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3dd112b07d23d18b0800000000000000
+      internalID: -5179928097220125229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_191
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 171
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3cea8782e4150b20800000000000000
+      internalID: 3099906881683647548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_192
+      rect:
+        serializedVersion: 2
+        x: 1162
+        y: 136
+        width: 88
+        height: 51
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69d63c35dab307720800000000000000
+      internalID: 2841836980491480470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_193
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 138
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1b270d135f71ae900800000000000000
+      internalID: 714409832761815729
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_194
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 138
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69b72fb7846c3da60800000000000000
+      internalID: 7697714202725743510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_195
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 138
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f5013fe9ad05ebf0800000000000000
+      internalID: -295815177009297935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_196
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 138
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 299fa11d264340360800000000000000
+      internalID: 7134885308681353618
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_197
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 138
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: df8a1c622f93760d0800000000000000
+      internalID: -3429708879024248579
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_198
+      rect:
+        serializedVersion: 2
+        x: 23
+        y: 82
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 023f9cc0490fd1b70800000000000000
+      internalID: 8871511359650132768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_199
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 107
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f571073ec544f4d70800000000000000
+      internalID: 9029510943644587871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_200
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 106
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a4ce87b4f0653deb0800000000000000
+      internalID: -4696315362726581174
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_201
+      rect:
+        serializedVersion: 2
+        x: 213
+        y: 108
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12743131a54ab4190800000000000000
+      internalID: -7977101608182659295
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_202
+      rect:
+        serializedVersion: 2
+        x: 273
+        y: 82
+        width: 22
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: af002695ec3f298c0800000000000000
+      internalID: -3993861851935801094
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_203
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 107
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 07ae6fed1e6425910800000000000000
+      internalID: 1824598734960781936
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_204
+      rect:
+        serializedVersion: 2
+        x: 432
+        y: 106
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0b3c5c659bc097a20800000000000000
+      internalID: 3060491411939247024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_205
+      rect:
+        serializedVersion: 2
+        x: 463
+        y: 108
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 47334358a94d71300800000000000000
+      internalID: 222880466702971764
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_206
+      rect:
+        serializedVersion: 2
+        x: 508
+        y: 82
+        width: 37
+        height: 47
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7596dd99e22d0dc0800000000000000
+      internalID: -3671239734466275974
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_207
+      rect:
+        serializedVersion: 2
+        x: 537
+        y: 106
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 59d175a30e5a74ef0800000000000000
+      internalID: -123948082259354219
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_208
+      rect:
+        serializedVersion: 2
+        x: 756
+        y: 82
+        width: 39
+        height: 41
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: dec9d48e46d18c730800000000000000
+      internalID: 4019494986659503341
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_209
+      rect:
+        serializedVersion: 2
+        x: 787
+        y: 106
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f09a7baa07d428190800000000000000
+      internalID: -7961716044941776625
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_210
+      rect:
+        serializedVersion: 2
+        x: 1006
+        y: 82
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bf072fc3ffbd26080800000000000000
+      internalID: -9195545599851466501
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_211
+      rect:
+        serializedVersion: 2
+        x: 1037
+        y: 106
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebbaeb3809a7a23c0800000000000000
+      internalID: -4383556526187566146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_212
+      rect:
+        serializedVersion: 2
+        x: 162
+        y: 85
+        width: 22
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b7974f0fe48130ab0800000000000000
+      internalID: -5043160430395754117
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_213
+      rect:
+        serializedVersion: 2
+        x: 233
+        y: 93
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ea921f2c770a597c0800000000000000
+      internalID: -4065166652399867474
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_214
+      rect:
+        serializedVersion: 2
+        x: 412
+        y: 93
+        width: 8
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 72b716c73a00ad5d0800000000000000
+      internalID: -3037114296541545689
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_215
+      rect:
+        serializedVersion: 2
+        x: 491
+        y: 95
+        width: 10
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f2fd99b4817700e0800000000000000
+      internalID: -2303747869512961296
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_216
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 74
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f2f1e9de4ab7e530800000000000000
+      internalID: 3884278051456021239
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_217
+      rect:
+        serializedVersion: 2
+        x: 187
+        y: 72
+        width: 18
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 79f8fa9e8e05dde20800000000000000
+      internalID: 3376944256880971671
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_218
+      rect:
+        serializedVersion: 2
+        x: 215
+        y: 74
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b2d489353399424b0800000000000000
+      internalID: -5466075601996067541
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_219
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 74
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1645add6f9ab93980800000000000000
+      internalID: -8558604422935325599
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_220
+      rect:
+        serializedVersion: 2
+        x: 429
+        y: 72
+        width: 26
+        height: 18
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 020785379a91125d0800000000000000
+      internalID: -3089159653824106464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_221
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 74
+        width: 17
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5dc7d26d9b54dabb0800000000000000
+      internalID: -4923202153181512491
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_222
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 74
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ebded00a781993380800000000000000
+      internalID: -8990995169376604738
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_223
+      rect:
+        serializedVersion: 2
+        x: 777
+        y: 74
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3756edd03edcb3c50800000000000000
+      internalID: 6646132050189247859
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_224
+      rect:
+        serializedVersion: 2
+        x: 1027
+        y: 74
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a7afc53cb5c62a20800000000000000
+      internalID: 3037332410855303072
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_225
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 18
+        width: 40
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c88bed921f92c96f0800000000000000
+      internalID: -676619728246097780
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_226
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 42
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10565e389b3d48470800000000000000
+      internalID: 8396068399060706561
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_227
+      rect:
+        serializedVersion: 2
+        x: 258
+        y: 18
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2aa179562607cf650800000000000000
+      internalID: 6268008349306395298
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_228
+      rect:
+        serializedVersion: 2
+        x: 287
+        y: 42
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f305a5f5b47fac7c0800000000000000
+      internalID: -4050153011771977665
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_229
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 10
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee2eb5377acdb4180800000000000000
+      internalID: -9129961207810497810
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Skill_1_230
+      rect:
+        serializedVersion: 2
+        x: 277
+        y: 10
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 469f58d3dc946eff0800000000000000
+      internalID: -7237203545163420
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      New_Evil_Celestia_Skill_1_0: -2308792430509113598
+      New_Evil_Celestia_Skill_1_1: -1820120827639990070
+      New_Evil_Celestia_Skill_1_10: 7191784031552819774
+      New_Evil_Celestia_Skill_1_100: -1391114437011937538
+      New_Evil_Celestia_Skill_1_101: 8610104006881571726
+      New_Evil_Celestia_Skill_1_102: -6388958755528009773
+      New_Evil_Celestia_Skill_1_103: 6906247557394121479
+      New_Evil_Celestia_Skill_1_104: -6269796399695722012
+      New_Evil_Celestia_Skill_1_105: 1072909685372334306
+      New_Evil_Celestia_Skill_1_106: -5246548201400081542
+      New_Evil_Celestia_Skill_1_107: -6759569570730907418
+      New_Evil_Celestia_Skill_1_108: -8375486266564068624
+      New_Evil_Celestia_Skill_1_109: -4619702185547723585
+      New_Evil_Celestia_Skill_1_11: -7646311929753038538
+      New_Evil_Celestia_Skill_1_110: -5075574336507106056
+      New_Evil_Celestia_Skill_1_111: -3893652613696122005
+      New_Evil_Celestia_Skill_1_112: 8204121253868136109
+      New_Evil_Celestia_Skill_1_113: 3466574541569076132
+      New_Evil_Celestia_Skill_1_114: -4824602698606037013
+      New_Evil_Celestia_Skill_1_115: 9045416359289072148
+      New_Evil_Celestia_Skill_1_116: 1394215349426225897
+      New_Evil_Celestia_Skill_1_117: -2166168672930260269
+      New_Evil_Celestia_Skill_1_118: 1304387078311469369
+      New_Evil_Celestia_Skill_1_119: -862066451491786283
+      New_Evil_Celestia_Skill_1_12: 3805289961596968585
+      New_Evil_Celestia_Skill_1_120: -8742543058413975616
+      New_Evil_Celestia_Skill_1_121: -4650442460017819507
+      New_Evil_Celestia_Skill_1_122: 2267650659603580731
+      New_Evil_Celestia_Skill_1_123: 4181984946058776063
+      New_Evil_Celestia_Skill_1_124: -6784874123791827484
+      New_Evil_Celestia_Skill_1_125: 1409419749353058501
+      New_Evil_Celestia_Skill_1_126: -4732675905658696613
+      New_Evil_Celestia_Skill_1_127: 2260950258860553909
+      New_Evil_Celestia_Skill_1_128: 1908377087104939083
+      New_Evil_Celestia_Skill_1_129: -4001608166236275159
+      New_Evil_Celestia_Skill_1_13: -5180043935638316557
+      New_Evil_Celestia_Skill_1_130: -1919781971407652404
+      New_Evil_Celestia_Skill_1_131: 3054252214419681306
+      New_Evil_Celestia_Skill_1_132: 8844876786029909792
+      New_Evil_Celestia_Skill_1_133: 112542184459659878
+      New_Evil_Celestia_Skill_1_134: 39917934643902240
+      New_Evil_Celestia_Skill_1_135: 5091880017567920501
+      New_Evil_Celestia_Skill_1_136: 1753558590957612386
+      New_Evil_Celestia_Skill_1_137: 5551328862057036669
+      New_Evil_Celestia_Skill_1_138: 5588888148652008448
+      New_Evil_Celestia_Skill_1_139: 5089317872662783158
+      New_Evil_Celestia_Skill_1_14: 5142194017223500597
+      New_Evil_Celestia_Skill_1_140: -4069389964346847329
+      New_Evil_Celestia_Skill_1_141: 6420380338786645086
+      New_Evil_Celestia_Skill_1_142: 3872829296552268291
+      New_Evil_Celestia_Skill_1_143: -4608518211232640559
+      New_Evil_Celestia_Skill_1_144: 6565279220915824297
+      New_Evil_Celestia_Skill_1_145: 8787043493844253151
+      New_Evil_Celestia_Skill_1_146: 3753487269705088772
+      New_Evil_Celestia_Skill_1_147: -7662601304639656754
+      New_Evil_Celestia_Skill_1_148: -4429618472934700672
+      New_Evil_Celestia_Skill_1_149: 7586622614325568610
+      New_Evil_Celestia_Skill_1_15: 3831835184097297263
+      New_Evil_Celestia_Skill_1_150: 1854879910843124338
+      New_Evil_Celestia_Skill_1_151: -8950899851095201206
+      New_Evil_Celestia_Skill_1_152: 3663476414413208074
+      New_Evil_Celestia_Skill_1_153: -6030103148981278308
+      New_Evil_Celestia_Skill_1_154: 1444345309677242932
+      New_Evil_Celestia_Skill_1_155: -4684737599102735034
+      New_Evil_Celestia_Skill_1_156: -8822989442301706525
+      New_Evil_Celestia_Skill_1_157: 4417616242423286364
+      New_Evil_Celestia_Skill_1_158: 665344058707313342
+      New_Evil_Celestia_Skill_1_159: -3642418581400634524
+      New_Evil_Celestia_Skill_1_16: 7252491964198699765
+      New_Evil_Celestia_Skill_1_160: 3027186174427711671
+      New_Evil_Celestia_Skill_1_161: -6893599200225622911
+      New_Evil_Celestia_Skill_1_162: -7944065116732902318
+      New_Evil_Celestia_Skill_1_163: -6009274735853541923
+      New_Evil_Celestia_Skill_1_164: -4153153763952072425
+      New_Evil_Celestia_Skill_1_165: 2345122219350053365
+      New_Evil_Celestia_Skill_1_166: -7226732402421276847
+      New_Evil_Celestia_Skill_1_167: 8032722867560347176
+      New_Evil_Celestia_Skill_1_168: -4544014635562591102
+      New_Evil_Celestia_Skill_1_169: 9013102893714921067
+      New_Evil_Celestia_Skill_1_17: 8367786969746502348
+      New_Evil_Celestia_Skill_1_170: -1623434051476403374
+      New_Evil_Celestia_Skill_1_171: 7584157097720953907
+      New_Evil_Celestia_Skill_1_172: 6168587843411421847
+      New_Evil_Celestia_Skill_1_173: 8370561847843353648
+      New_Evil_Celestia_Skill_1_174: 4388671748198570381
+      New_Evil_Celestia_Skill_1_175: -8158277953972939667
+      New_Evil_Celestia_Skill_1_176: 7741607848798960834
+      New_Evil_Celestia_Skill_1_177: -1626431300277879395
+      New_Evil_Celestia_Skill_1_178: -8137741550360471861
+      New_Evil_Celestia_Skill_1_179: -8147781131086368464
+      New_Evil_Celestia_Skill_1_18: -8058901815310438080
+      New_Evil_Celestia_Skill_1_180: 2683751276245535298
+      New_Evil_Celestia_Skill_1_181: 6463851945816190110
+      New_Evil_Celestia_Skill_1_182: -7180936188181206122
+      New_Evil_Celestia_Skill_1_183: -7336333011989241377
+      New_Evil_Celestia_Skill_1_184: -3658604384842872993
+      New_Evil_Celestia_Skill_1_185: -1402884501710982381
+      New_Evil_Celestia_Skill_1_186: -4532805244120080629
+      New_Evil_Celestia_Skill_1_187: -1516090677153682970
+      New_Evil_Celestia_Skill_1_188: -7396110521344619808
+      New_Evil_Celestia_Skill_1_189: -4011000197450195020
+      New_Evil_Celestia_Skill_1_19: 6702110882010686164
+      New_Evil_Celestia_Skill_1_190: -5179928097220125229
+      New_Evil_Celestia_Skill_1_191: 3099906881683647548
+      New_Evil_Celestia_Skill_1_192: 2841836980491480470
+      New_Evil_Celestia_Skill_1_193: 714409832761815729
+      New_Evil_Celestia_Skill_1_194: 7697714202725743510
+      New_Evil_Celestia_Skill_1_195: -295815177009297935
+      New_Evil_Celestia_Skill_1_196: 7134885308681353618
+      New_Evil_Celestia_Skill_1_197: -3429708879024248579
+      New_Evil_Celestia_Skill_1_198: 8871511359650132768
+      New_Evil_Celestia_Skill_1_199: 9029510943644587871
+      New_Evil_Celestia_Skill_1_2: -639376210158828942
+      New_Evil_Celestia_Skill_1_20: 9057018455803151920
+      New_Evil_Celestia_Skill_1_200: -4696315362726581174
+      New_Evil_Celestia_Skill_1_201: -7977101608182659295
+      New_Evil_Celestia_Skill_1_202: -3993861851935801094
+      New_Evil_Celestia_Skill_1_203: 1824598734960781936
+      New_Evil_Celestia_Skill_1_204: 3060491411939247024
+      New_Evil_Celestia_Skill_1_205: 222880466702971764
+      New_Evil_Celestia_Skill_1_206: -3671239734466275974
+      New_Evil_Celestia_Skill_1_207: -123948082259354219
+      New_Evil_Celestia_Skill_1_208: 4019494986659503341
+      New_Evil_Celestia_Skill_1_209: -7961716044941776625
+      New_Evil_Celestia_Skill_1_21: -3483036841560847059
+      New_Evil_Celestia_Skill_1_210: -9195545599851466501
+      New_Evil_Celestia_Skill_1_211: -4383556526187566146
+      New_Evil_Celestia_Skill_1_212: -5043160430395754117
+      New_Evil_Celestia_Skill_1_213: -4065166652399867474
+      New_Evil_Celestia_Skill_1_214: -3037114296541545689
+      New_Evil_Celestia_Skill_1_215: -2303747869512961296
+      New_Evil_Celestia_Skill_1_216: 3884278051456021239
+      New_Evil_Celestia_Skill_1_217: 3376944256880971671
+      New_Evil_Celestia_Skill_1_218: -5466075601996067541
+      New_Evil_Celestia_Skill_1_219: -8558604422935325599
+      New_Evil_Celestia_Skill_1_22: -2434713150870510539
+      New_Evil_Celestia_Skill_1_220: -3089159653824106464
+      New_Evil_Celestia_Skill_1_221: -4923202153181512491
+      New_Evil_Celestia_Skill_1_222: -8990995169376604738
+      New_Evil_Celestia_Skill_1_223: 6646132050189247859
+      New_Evil_Celestia_Skill_1_224: 3037332410855303072
+      New_Evil_Celestia_Skill_1_225: -676619728246097780
+      New_Evil_Celestia_Skill_1_226: 8396068399060706561
+      New_Evil_Celestia_Skill_1_227: 6268008349306395298
+      New_Evil_Celestia_Skill_1_228: -4050153011771977665
+      New_Evil_Celestia_Skill_1_229: -9129961207810497810
+      New_Evil_Celestia_Skill_1_23: 2563921732640805293
+      New_Evil_Celestia_Skill_1_230: -7237203545163420
+      New_Evil_Celestia_Skill_1_24: 8790997172856573210
+      New_Evil_Celestia_Skill_1_25: -6199275287408324437
+      New_Evil_Celestia_Skill_1_26: 6742150171352876014
+      New_Evil_Celestia_Skill_1_27: 3052096736327548176
+      New_Evil_Celestia_Skill_1_28: 525179035062333378
+      New_Evil_Celestia_Skill_1_29: 8372531820460472455
+      New_Evil_Celestia_Skill_1_3: 841567454995326627
+      New_Evil_Celestia_Skill_1_30: 1927952942659293388
+      New_Evil_Celestia_Skill_1_31: 1789008864086270184
+      New_Evil_Celestia_Skill_1_32: -728575345973458136
+      New_Evil_Celestia_Skill_1_33: -6055953270895950622
+      New_Evil_Celestia_Skill_1_34: -7535674636573549067
+      New_Evil_Celestia_Skill_1_35: -314183590776323533
+      New_Evil_Celestia_Skill_1_36: -3552752306927908935
+      New_Evil_Celestia_Skill_1_37: 1968986277006066187
+      New_Evil_Celestia_Skill_1_38: -5681777094229305769
+      New_Evil_Celestia_Skill_1_39: -4764114239930988273
+      New_Evil_Celestia_Skill_1_4: -2379257111027538472
+      New_Evil_Celestia_Skill_1_40: 4327971456555371569
+      New_Evil_Celestia_Skill_1_41: 8449161868293087118
+      New_Evil_Celestia_Skill_1_42: 7813594261927843433
+      New_Evil_Celestia_Skill_1_43: -1800075634235424259
+      New_Evil_Celestia_Skill_1_44: -8859516489870290150
+      New_Evil_Celestia_Skill_1_45: -8968623023879038552
+      New_Evil_Celestia_Skill_1_46: 5628066030147616136
+      New_Evil_Celestia_Skill_1_47: 4478033499183032879
+      New_Evil_Celestia_Skill_1_48: -2001896301961289766
+      New_Evil_Celestia_Skill_1_49: 8656625786103899261
+      New_Evil_Celestia_Skill_1_5: 1706264082576162946
+      New_Evil_Celestia_Skill_1_50: 8784311278716453008
+      New_Evil_Celestia_Skill_1_51: -5720433558495668751
+      New_Evil_Celestia_Skill_1_52: 6234128904574084078
+      New_Evil_Celestia_Skill_1_53: 4530326099090399522
+      New_Evil_Celestia_Skill_1_54: 3508960557984382858
+      New_Evil_Celestia_Skill_1_55: -7560093806067147626
+      New_Evil_Celestia_Skill_1_56: 7516000344561157013
+      New_Evil_Celestia_Skill_1_57: 8662228619059606300
+      New_Evil_Celestia_Skill_1_58: -4736709122135939975
+      New_Evil_Celestia_Skill_1_59: -8394153441364382980
+      New_Evil_Celestia_Skill_1_6: -9051080999519805289
+      New_Evil_Celestia_Skill_1_60: 8421924638454744032
+      New_Evil_Celestia_Skill_1_61: 3326201941189868628
+      New_Evil_Celestia_Skill_1_62: -6225204844292356987
+      New_Evil_Celestia_Skill_1_63: 1527656850264099266
+      New_Evil_Celestia_Skill_1_64: -6370779761951063375
+      New_Evil_Celestia_Skill_1_65: -2017857183796126457
+      New_Evil_Celestia_Skill_1_66: 7358950891088760219
+      New_Evil_Celestia_Skill_1_67: 4680901016329146750
+      New_Evil_Celestia_Skill_1_68: -6898833960801446120
+      New_Evil_Celestia_Skill_1_69: -8513168454418233545
+      New_Evil_Celestia_Skill_1_7: 4771604071044833974
+      New_Evil_Celestia_Skill_1_70: -1928357496470948627
+      New_Evil_Celestia_Skill_1_71: -5964416110373797130
+      New_Evil_Celestia_Skill_1_72: 4856678414975765824
+      New_Evil_Celestia_Skill_1_73: 3723776227847402638
+      New_Evil_Celestia_Skill_1_74: 3593086492043552854
+      New_Evil_Celestia_Skill_1_75: -3893658097470579109
+      New_Evil_Celestia_Skill_1_76: 9125482502141949362
+      New_Evil_Celestia_Skill_1_77: -8756550700995427236
+      New_Evil_Celestia_Skill_1_78: 4166141546097796910
+      New_Evil_Celestia_Skill_1_79: -1720067517473525678
+      New_Evil_Celestia_Skill_1_8: -8444806199225734294
+      New_Evil_Celestia_Skill_1_80: 2701039534308315751
+      New_Evil_Celestia_Skill_1_81: -6963340008779175965
+      New_Evil_Celestia_Skill_1_82: 3376300654128862733
+      New_Evil_Celestia_Skill_1_83: -4030782500665493984
+      New_Evil_Celestia_Skill_1_84: 8661661264656633322
+      New_Evil_Celestia_Skill_1_85: -5965359144101039369
+      New_Evil_Celestia_Skill_1_86: 6077559546234593635
+      New_Evil_Celestia_Skill_1_87: 4671150294210565355
+      New_Evil_Celestia_Skill_1_88: 6409389217995240414
+      New_Evil_Celestia_Skill_1_89: -1972742165264465366
+      New_Evil_Celestia_Skill_1_9: 1511993537302603382
+      New_Evil_Celestia_Skill_1_90: -6899461145857739268
+      New_Evil_Celestia_Skill_1_91: -2456140190402157996
+      New_Evil_Celestia_Skill_1_92: 1954987858798657943
+      New_Evil_Celestia_Skill_1_93: -5761810147128347930
+      New_Evil_Celestia_Skill_1_94: 4871441612822677511
+      New_Evil_Celestia_Skill_1_95: 6104868305203752906
+      New_Evil_Celestia_Skill_1_96: 3555667237406933790
+      New_Evil_Celestia_Skill_1_97: -8125573420829135628
+      New_Evil_Celestia_Skill_1_98: -1259701035040861905
+      New_Evil_Celestia_Skill_1_99: -4888676113756878728
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

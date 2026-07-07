@@ -1,0 +1,565 @@
+fileFormatVersion: 2
+guid: 1f8cbae0c7d83854a87f642c0cc765c8
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5010666259968105580
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_0
+  - first:
+      213: -723759936472329147
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_1
+  - first:
+      213: 5261028627226712627
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_2
+  - first:
+      213: 3618318994244531522
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_3
+  - first:
+      213: -3499199593868571298
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_4
+  - first:
+      213: -6680932527441836596
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_5
+  - first:
+      213: 7903258913212212394
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_6
+  - first:
+      213: -336953418660609221
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_7
+  - first:
+      213: -7511848902216280710
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_8
+  - first:
+      213: 7511868018629880808
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_9
+  - first:
+      213: 7397853808736184087
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_10
+  - first:
+      213: -7739386863719326496
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_11
+  - first:
+      213: -5774321538801430435
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_12
+  - first:
+      213: 2681344670154934529
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_13
+  - first:
+      213: -5834424712836963951
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_14
+  - first:
+      213: -2374120020333696853
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_15
+  - first:
+      213: -3341520865040095747
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_16
+  - first:
+      213: -8977652802827113998
+    second: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e1ad2e79d468d464abfaf49f78b8201a
+      internalID: -501318666
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_1
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbf852adf6a623b41a98ba999ca84066
+      internalID: -506621286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_2
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6538a66127cab394e8a65e2dfcad8fca
+      internalID: -1350586171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_3
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74ec41413532b2b43bd6ed672ab7fc67
+      internalID: -492200067
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_4
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 192
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e7ec85797a24123468f0eeeb52110910
+      internalID: -2032776470
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_5
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c55cfcbc5dde92b4ca336e6460d39c65
+      internalID: -1961138445
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_6
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12ebfc5e01fd2c44281b787751304809
+      internalID: 1260659146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_7
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c674845012f181c4aa8a0727d9fb9763
+      internalID: 1800367978
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_8
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 16c7a531acfb78f4e89db79d9dd01e9b
+      internalID: -666557784
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_9
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 128
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8c340e9ee5d491b4d847d009949e34ac
+      internalID: 652367134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_10
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5c0a7912f5194b040920decba0bd28c3
+      internalID: 1078281940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_11
+      rect:
+        serializedVersion: 2
+        x: 64
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0fafee17e8605c24d9eb8f45f96869f7
+      internalID: -1993542176
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_12
+      rect:
+        serializedVersion: 2
+        x: 128
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: cc823aa32e0ba5c4fb18186cef7833f7
+      internalID: -1588809157
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_13
+      rect:
+        serializedVersion: 2
+        x: 192
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e8d5f52a359399449c671c3e6721213
+      internalID: -682643010
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 64
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fb22d420db4de14409e8e866bdae23a3
+      internalID: -226431051
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 64
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 8e991368f05149d49b6c6933d44416ff
+      internalID: -1761983497
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2326c37d74f353147a3d8cad193bb71a
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_0: -501318666
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_1: -506621286
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_10: 1078281940
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_11: -1993542176
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_12: -1588809157
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_13: -682643010
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_14: -226431051
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_15: -1761983497
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_2: -1350586171
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_3: -492200067
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_4: -2032776470
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_5: -1961138445
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_6: 1260659146
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_7: 1800367978
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_8: -666557784
+      New_Non-Evil_Celestia_Sprite_2.0_Enter_Win_Screen_9: 652367134
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,689 @@
+fileFormatVersion: 2
+guid: 80093a10d997f4b4b9d8d723e073442f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 803702835361431515
+    second: New_Evil_Celestia_Dying_0
+  - first:
+      213: -5832476388591065440
+    second: New_Evil_Celestia_Dying_1
+  - first:
+      213: 3635267760915555704
+    second: New_Evil_Celestia_Dying_2
+  - first:
+      213: -1224051008496788652
+    second: New_Evil_Celestia_Dying_3
+  - first:
+      213: -1089577614045396008
+    second: New_Evil_Celestia_Dying_4
+  - first:
+      213: -2454168852360932781
+    second: New_Evil_Celestia_Dying_5
+  - first:
+      213: 9055593965159537864
+    second: New_Evil_Celestia_Dying_6
+  - first:
+      213: -8839831415165114714
+    second: New_Evil_Celestia_Dying_7
+  - first:
+      213: 4570306318362186210
+    second: New_Evil_Celestia_Dying_8
+  - first:
+      213: 8823000820429429007
+    second: New_Evil_Celestia_Dying_9
+  - first:
+      213: 8695195637438993716
+    second: New_Evil_Celestia_Dying_10
+  - first:
+      213: -1712473112715282850
+    second: New_Evil_Celestia_Dying_11
+  - first:
+      213: 6013522483523926438
+    second: New_Evil_Celestia_Dying_12
+  - first:
+      213: 6923469661745809359
+    second: New_Evil_Celestia_Dying_13
+  - first:
+      213: -3224254459409412494
+    second: New_Evil_Celestia_Dying_14
+  - first:
+      213: 8174347439880725044
+    second: New_Evil_Celestia_Dying_15
+  - first:
+      213: -855213150292344988
+    second: New_Evil_Celestia_Dying_16
+  - first:
+      213: -5033954199544478192
+    second: New_Evil_Celestia_Dying_17
+  - first:
+      213: -3884794567417659249
+    second: New_Evil_Celestia_Dying_18
+  - first:
+      213: -6218172610112364097
+    second: New_Evil_Celestia_Dying_19
+  - first:
+      213: 225942057571749515
+    second: New_Evil_Celestia_Dying_20
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_0
+      rect:
+        serializedVersion: 2
+        x: 8
+        y: 210
+        width: 37
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bdf31b67873572b00800000000000000
+      internalID: 803702835361431515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_1
+      rect:
+        serializedVersion: 2
+        x: 37
+        y: 234
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0a62d2950a1ee0fa0800000000000000
+      internalID: -5832476388591065440
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_2
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 202
+        width: 39
+        height: 39
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8752dc0a4c0137230800000000000000
+      internalID: 3635267760915555704
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_3
+      rect:
+        serializedVersion: 2
+        x: 292
+        y: 218
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45b1793d71c430fe0800000000000000
+      internalID: -1224051008496788652
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_4
+      rect:
+        serializedVersion: 2
+        x: 27
+        y: 202
+        width: 14
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8d34b9fceea01e0f0800000000000000
+      internalID: -1089577614045396008
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_5
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 150
+        width: 17
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 352d2387e6a01fdd0800000000000000
+      internalID: -2454168852360932781
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_6
+      rect:
+        serializedVersion: 2
+        x: 22
+        y: 139
+        width: 20
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8cc51839bbeebad70800000000000000
+      internalID: 9055593965159537864
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_7
+      rect:
+        serializedVersion: 2
+        x: 42
+        y: 151
+        width: 15
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a6aeb0d92c925580800000000000000
+      internalID: -8839831415165114714
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_8
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 143
+        width: 16
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e193bcc16dfc6f30800000000000000
+      internalID: 4570306318362186210
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_9
+      rect:
+        serializedVersion: 2
+        x: 269
+        y: 139
+        width: 23
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f091daaff78917a70800000000000000
+      internalID: 8823000820429429007
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_10
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 143
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 435d316fc5a8ba870800000000000000
+      internalID: 8695195637438993716
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_11
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 80
+        width: 11
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e56b23de6c21c38e0800000000000000
+      internalID: -1712473112715282850
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_12
+      rect:
+        serializedVersion: 2
+        x: 12
+        y: 75
+        width: 30
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a9b44776d2547350800000000000000
+      internalID: 6013522483523926438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_13
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 79
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fc78d89a9fa151060800000000000000
+      internalID: 6923469661745809359
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_14
+      rect:
+        serializedVersion: 2
+        x: 256
+        y: 82
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27ece69e6a52143d0800000000000000
+      internalID: -3224254459409412494
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_15
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 75
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 432e6b0efad117170800000000000000
+      internalID: 8174347439880725044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_16
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 79
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 46ff491cb2ca124f0800000000000000
+      internalID: -855213150292344988
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_17
+      rect:
+        serializedVersion: 2
+        x: 5
+        y: 11
+        width: 37
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 016c098935dc32ab0800000000000000
+      internalID: -5033954199544478192
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_18
+      rect:
+        serializedVersion: 2
+        x: 43
+        y: 15
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f8004b76cef661ac0800000000000000
+      internalID: -3884794567417659249
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_19
+      rect:
+        serializedVersion: 2
+        x: 272
+        y: 11
+        width: 20
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fb16036d4fc94b9a0800000000000000
+      internalID: -6218172610112364097
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Dying_20
+      rect:
+        serializedVersion: 2
+        x: 293
+        y: 15
+        width: 13
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b8e8261ba15b22300800000000000000
+      internalID: 225942057571749515
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      New_Evil_Celestia_Dying_0: 803702835361431515
+      New_Evil_Celestia_Dying_1: -5832476388591065440
+      New_Evil_Celestia_Dying_10: 8695195637438993716
+      New_Evil_Celestia_Dying_11: -1712473112715282850
+      New_Evil_Celestia_Dying_12: 6013522483523926438
+      New_Evil_Celestia_Dying_13: 6923469661745809359
+      New_Evil_Celestia_Dying_14: -3224254459409412494
+      New_Evil_Celestia_Dying_15: 8174347439880725044
+      New_Evil_Celestia_Dying_16: -855213150292344988
+      New_Evil_Celestia_Dying_17: -5033954199544478192
+      New_Evil_Celestia_Dying_18: -3884794567417659249
+      New_Evil_Celestia_Dying_19: -6218172610112364097
+      New_Evil_Celestia_Dying_2: 3635267760915555704
+      New_Evil_Celestia_Dying_20: 225942057571749515
+      New_Evil_Celestia_Dying_3: -1224051008496788652
+      New_Evil_Celestia_Dying_4: -1089577614045396008
+      New_Evil_Celestia_Dying_5: -2454168852360932781
+      New_Evil_Celestia_Dying_6: 9055593965159537864
+      New_Evil_Celestia_Dying_7: -8839831415165114714
+      New_Evil_Celestia_Dying_8: 4570306318362186210
+      New_Evil_Celestia_Dying_9: 8823000820429429007
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

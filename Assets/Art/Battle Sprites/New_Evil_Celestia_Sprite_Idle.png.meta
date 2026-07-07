@@ -1,0 +1,445 @@
+fileFormatVersion: 2
+guid: 131fee01e8d42164eaa3502a969a714e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -3737804118916805319
+    second: New_Evil_Celestia_Sprite_Idle_0
+  - first:
+      213: -1765468693344961887
+    second: New_Evil_Celestia_Sprite_Idle_1
+  - first:
+      213: 3146788067860088532
+    second: New_Evil_Celestia_Sprite_Idle_2
+  - first:
+      213: -7656071408873320835
+    second: New_Evil_Celestia_Sprite_Idle_3
+  - first:
+      213: 2689386290186915314
+    second: New_Evil_Celestia_Sprite_Idle_4
+  - first:
+      213: -3128429714731947035
+    second: New_Evil_Celestia_Sprite_Idle_5
+  - first:
+      213: -3119209773486993001
+    second: New_Evil_Celestia_Sprite_Idle_6
+  - first:
+      213: -7549658419039274408
+    second: New_Evil_Celestia_Sprite_Idle_7
+  - first:
+      213: -8017485248187301146
+    second: New_Evil_Celestia_Sprite_Idle_8
+  - first:
+      213: 6370084525547207876
+    second: New_Evil_Celestia_Sprite_Idle_9
+  - first:
+      213: -5954073897866157311
+    second: New_Evil_Celestia_Sprite_Idle_10
+  - first:
+      213: -18371258932424592
+    second: New_Evil_Celestia_Sprite_Idle_11
+  - first:
+      213: 1706155129908934697
+    second: New_Evil_Celestia_Sprite_Idle_12
+  - first:
+      213: -5962425610287783015
+    second: New_Evil_Celestia_Sprite_Idle_13
+  - first:
+      213: -6102853445446030174
+    second: New_Evil_Celestia_Sprite_Idle_14
+  - first:
+      213: -2694125429406805255
+    second: New_Evil_Celestia_Sprite_Idle_15
+  - first:
+      213: -2456591389251941317
+    second: New_Evil_Celestia_Sprite_Idle_16
+  - first:
+      213: 553371106238999011
+    second: New_Evil_Celestia_Sprite_Idle_17
+  - first:
+      213: -7567582751521951765
+    second: New_Evil_Celestia_Sprite_Idle_18
+  - first:
+      213: 5604230555843153785
+    second: New_Evil_Celestia_Sprite_Idle_19
+  - first:
+      213: 2544082847246960396
+    second: New_Evil_Celestia_Sprite_Idle_20
+  - first:
+      213: -8588548129490483545
+    second: New_Evil_Celestia_Sprite_Idle_21
+  - first:
+      213: 2042146202637211142
+    second: New_Evil_Celestia_Sprite_Idle_22
+  - first:
+      213: -6355772061094747282
+    second: New_Evil_Celestia_Sprite_Idle_23
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Sprite_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 250
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 93dc8f325f6a02cc0800000000000000
+      internalID: -3737804118916805319
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Sprite_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 192
+        width: 250
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1aab917c39bcf77e0800000000000000
+      internalID: -1765468693344961887
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Sprite_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 192
+        width: 250
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4d60d384313abab20800000000000000
+      internalID: 3146788067860088532
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Sprite_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 250
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d7ec4130e9b20c590800000000000000
+      internalID: -7656071408873320835
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Sprite_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 128
+        width: 250
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2fd856af49e925520800000000000000
+      internalID: 2689386290186915314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Sprite_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 128
+        width: 250
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5eb20a4efb59594d0800000000000000
+      internalID: -3128429714731947035
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Sprite_Idle_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 250
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 791916fbc3756b4d0800000000000000
+      internalID: -3119209773486993001
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Sprite_Idle_7
+      rect:
+        serializedVersion: 2
+        x: 250
+        y: 64
+        width: 250
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 85a70adeaa93a3790800000000000000
+      internalID: -7549658419039274408
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Sprite_Idle_8
+      rect:
+        serializedVersion: 2
+        x: 500
+        y: 64
+        width: 250
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6e28cdd25ab2cb090800000000000000
+      internalID: -8017485248187301146
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Evil_Celestia_Sprite_Idle_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 250
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4cc34763026176850800000000000000
+      internalID: 6370084525547207876
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: bb0bef9be7d5cc24fbabb90a388b9bff
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      New_Evil_Celestia_Sprite_Idle_0: -3737804118916805319
+      New_Evil_Celestia_Sprite_Idle_1: -1765468693344961887
+      New_Evil_Celestia_Sprite_Idle_2: 3146788067860088532
+      New_Evil_Celestia_Sprite_Idle_3: -7656071408873320835
+      New_Evil_Celestia_Sprite_Idle_4: 2689386290186915314
+      New_Evil_Celestia_Sprite_Idle_5: -3128429714731947035
+      New_Evil_Celestia_Sprite_Idle_6: -3119209773486993001
+      New_Evil_Celestia_Sprite_Idle_7: -7549658419039274408
+      New_Evil_Celestia_Sprite_Idle_8: -8017485248187301146
+      New_Evil_Celestia_Sprite_Idle_9: 6370084525547207876
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

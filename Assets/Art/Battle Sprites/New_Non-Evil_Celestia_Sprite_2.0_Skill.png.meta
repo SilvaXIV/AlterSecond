@@ -1,0 +1,1092 @@
+fileFormatVersion: 2
+guid: 618f361cdd397cb4dade5958f359b1ea
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -8895907736000182438
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_0
+  - first:
+      213: 3917215043799766597
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_1
+  - first:
+      213: -2581869198139986029
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_2
+  - first:
+      213: -3514905461938305823
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_3
+  - first:
+      213: 7150633799159105417
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_4
+  - first:
+      213: 5793633546316241616
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_5
+  - first:
+      213: 9138373413318022898
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_6
+  - first:
+      213: 4294325959800833678
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_7
+  - first:
+      213: 6196531977843798041
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_8
+  - first:
+      213: -8925197416826541154
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_9
+  - first:
+      213: 5172681269317973286
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_10
+  - first:
+      213: -5162595938404404510
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_11
+  - first:
+      213: 585275743480134162
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_12
+  - first:
+      213: -1524136303433299207
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_13
+  - first:
+      213: 4768280115929017708
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_14
+  - first:
+      213: -8414300726629341786
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_15
+  - first:
+      213: -2377004574302446983
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_16
+  - first:
+      213: 1092354478897380981
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_17
+  - first:
+      213: 6768394943143435717
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_18
+  - first:
+      213: 5589976706389570234
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_19
+  - first:
+      213: -8847290491370684345
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_20
+  - first:
+      213: -4015289709944541456
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_21
+  - first:
+      213: -6448795906306540349
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_22
+  - first:
+      213: 6494643118420585510
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_23
+  - first:
+      213: -9100319596215060602
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_24
+  - first:
+      213: -2533159573433429316
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_25
+  - first:
+      213: 410141540370955990
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_26
+  - first:
+      213: 8486645204016427398
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_27
+  - first:
+      213: -1054587781365815268
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_28
+  - first:
+      213: 8579289120025510414
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_29
+  - first:
+      213: 3358018712612721938
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_30
+  - first:
+      213: 4055771189738906283
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_31
+  - first:
+      213: -5894293510952985577
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_32
+  - first:
+      213: -8262327804644426502
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_33
+  - first:
+      213: 6072961218359398079
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_34
+  - first:
+      213: 932031338768285313
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_35
+  - first:
+      213: 4541779586149693113
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_36
+  - first:
+      213: -3549243392001817435
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_37
+  - first:
+      213: 998144668738200861
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_38
+  - first:
+      213: 8447627623326888804
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_39
+  - first:
+      213: -4566449282666080928
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_40
+  - first:
+      213: -3185849920559003156
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_41
+  - first:
+      213: -625398602340341957
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_42
+  - first:
+      213: 3049017132983143287
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_43
+  - first:
+      213: -8268797445340313310
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_44
+  - first:
+      213: -268437670980508703
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_45
+  - first:
+      213: 8832325061596716966
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_46
+  - first:
+      213: 3710525670978650897
+    second: New_Non-Evil_Celestia_Sprite_2.0_Skill_47
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: iOS
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 704
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a574f01fb036b8480800000000000000
+      internalID: -8895907736000182438
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_1
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 704
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 546508af35ebc5630800000000000000
+      internalID: 3917215043799766597
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_2
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 704
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 39fe754c4ab5b2cd0800000000000000
+      internalID: -2581869198139986029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_3
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 640
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e4461aea1c883fc0800000000000000
+      internalID: -3514905461938305823
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_4
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 640
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 987c7cdfd872c3360800000000000000
+      internalID: 7150633799159105417
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_5
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 640
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0da57fea30f176050800000000000000
+      internalID: 5793633546316241616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_6
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 576
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2f6d1b5c33602de70800000000000000
+      internalID: 9138373413318022898
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_7
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 576
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e86caa745b2889b30800000000000000
+      internalID: 4294325959800833678
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_8
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 576
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9107ab2d0018ef550800000000000000
+      internalID: 6196531977843798041
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_9
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 512
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e9be1d3bc34532480800000000000000
+      internalID: -8925197416826541154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_10
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 512
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 625b30a553e09c740800000000000000
+      internalID: 5172681269317973286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_11
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 512
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2e2f78cb856ca58b0800000000000000
+      internalID: -5162595938404404510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_12
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 448
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21a39c110315f1800800000000000000
+      internalID: 585275743480134162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_13
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 448
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9fac4947b1e29dae0800000000000000
+      internalID: -1524136303433299207
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_14
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 448
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c6de18380855c2240800000000000000
+      internalID: 4768280115929017708
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_15
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 384
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6a562fbe1166a3b80800000000000000
+      internalID: -8414300726629341786
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_16
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 384
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 97a593ffeee230fd0800000000000000
+      internalID: -2377004574302446983
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_17
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 384
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 57e3c7b6c92d82f00800000000000000
+      internalID: 1092354478897380981
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 320
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5cd5d9d175b2eed50800000000000000
+      internalID: 6768394943143435717
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_19
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 320
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ab2fe0f8236939d40800000000000000
+      internalID: 5589976706389570234
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_20
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 320
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 740c82d4c2c183580800000000000000
+      internalID: -8847290491370684345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_21
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 256
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fe69706843d648c0800000000000000
+      internalID: -4015289709944541456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_22
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 256
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3ccfa975a464186a0800000000000000
+      internalID: -6448795906306540349
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_23
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 256
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 62ce460918b912a50800000000000000
+      internalID: 6494643118420585510
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_24
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 192
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6873315fa8b25b180800000000000000
+      internalID: -9100319596215060602
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_25
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 192
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb2de1a0ac868dcd0800000000000000
+      internalID: -2533159573433429316
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_26
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 192
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6de3175de8d11b500800000000000000
+      internalID: 410141540370955990
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_27
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 128
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 681fb2059de96c570800000000000000
+      internalID: 8486645204016427398
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_28
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 128
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c182933100a5d51f0800000000000000
+      internalID: -1054587781365815268
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_29
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 128
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e028e78eff1cf0770800000000000000
+      internalID: 8579289120025510414
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_30
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 64
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21555624a341a9e20800000000000000
+      internalID: 3358018712612721938
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_31
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 64
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ba2a6ae986ef84830800000000000000
+      internalID: 4055771189738906283
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_32
+      rect:
+        serializedVersion: 2
+        x: 520
+        y: 64
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 71cd1c5f743433ea0800000000000000
+      internalID: -5894293510952985577
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_33
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: afcf55a23a0565d80800000000000000
+      internalID: -8262327804644426502
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: New_Non-Evil_Celestia_Sprite_2.0_Skill_34
+      rect:
+        serializedVersion: 2
+        x: 260
+        y: 0
+        width: 260
+        height: 64
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fbe090b5d0e774450800000000000000
+      internalID: 6072961218359398079
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 0a7103e862d1a5147a63bb5777ad10de
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_0: -8895907736000182438
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_1: 3917215043799766597
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_10: 5172681269317973286
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_11: -5162595938404404510
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_12: 585275743480134162
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_13: -1524136303433299207
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_14: 4768280115929017708
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_15: -8414300726629341786
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_16: -2377004574302446983
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_17: 1092354478897380981
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_18: 6768394943143435717
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_19: 5589976706389570234
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_2: -2581869198139986029
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_20: -8847290491370684345
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_21: -4015289709944541456
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_22: -6448795906306540349
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_23: 6494643118420585510
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_24: -9100319596215060602
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_25: -2533159573433429316
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_26: 410141540370955990
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_27: 8486645204016427398
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_28: -1054587781365815268
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_29: 8579289120025510414
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_3: -3514905461938305823
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_30: 3358018712612721938
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_31: 4055771189738906283
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_32: -5894293510952985577
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_33: -8262327804644426502
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_34: 6072961218359398079
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_4: 7150633799159105417
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_5: 5793633546316241616
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_6: 9138373413318022898
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_7: 4294325959800833678
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_8: 6196531977843798041
+      New_Non-Evil_Celestia_Sprite_2.0_Skill_9: -8925197416826541154
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
